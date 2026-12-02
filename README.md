@@ -17,7 +17,7 @@ Vendor-neutral guide to the ENS protocol for app developers, auditors, and AI-ag
 
 Create and manage gasless ENS subnames off-chain using the `@thenamespace/offchain-manager` SDK. Supports `.eth` domains, imported web2 domains, and alternative TLDs.
 
-- **Auth**: API key from [dev.namespace.ninja](https://dev.namespace.ninja)
+- **Auth**: API key from the [Namespace App](https://app.namespace.ninja/offchain?activeTab=apiKeys)
 - **Setup**: `npm install @thenamespace/offchain-manager`
 - **Entry point**: [`skills/offchain-ens-subname-sdk/SKILL.md`](skills/offchain-ens-subname-sdk/SKILL.md)
 - **Install**: `npx skills add thenamespace/skills -s offchain-ens-subname-sdk`
@@ -109,7 +109,7 @@ These skills follow the [Agent Skills specification](https://agentskills.io/spec
 ## Official Links
 
 - [Namespace Platform](https://namespace.ninja)
-- [Developer Dashboard](https://dev.namespace.ninja)
+- [Namespace App API keys](https://app.namespace.ninja/offchain?activeTab=apiKeys)
 - [Offchain Manager SDK](https://www.npmjs.com/package/@thenamespace/offchain-manager)
 - [Avatar SDK](https://www.npmjs.com/package/@thenamespace/avatar)
 - [Mint Manager SDK](https://www.npmjs.com/package/@thenamespace/mint-manager)
